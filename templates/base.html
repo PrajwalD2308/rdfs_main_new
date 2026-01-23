@@ -1,11 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Dance Fitness Studio{% endblock %}</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <meta charset="UTF-8">
+
+  <title>{% block title %}Raj Dance Fitness Studio | Dance & Zumba Classes in Amravati{% endblock %}</title>
+
+  <meta name="description" content="Raj Dance Fitness Studio in Amravati offers professional dance, Zumba and fitness training for all age groups. Join us to dance, sweat and stay fit.">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://www.rajdancefitnessstudio.com">
+
+  <!-- Favicon / App Icons -->
+<link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32x32.png') }}">
+<link rel="apple-touch-icon" href="{{ url_for('static', filename='apple-touch-icon.png') }}">
+
+  <meta property="og:title" content="Raj Dance Fitness Studio | Dance & Zumba Classes in Amravati">
+  <meta property="og:description" content="Professional dance, Zumba & fitness training in Amravati for all age groups.">
+  <meta property="og:image" content="https://www.rajdancefitnessstudio.com/static/images/raj-dance-fitness-studio.png">
+  <meta property="og:url" content="https://www.rajdancefitnessstudio.com">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 
 <body>
 <header class="site-header">
