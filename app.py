@@ -3,7 +3,7 @@ import urllib.parse, os
 import smtplib
 from email.mime.text import MIMEText
 from datetime import datetime
-app = Flask(__name__)
+app = Flask(__name__,static_folder='static')
 
 
 # ---------------- EMAIL CONFIG ----------------
